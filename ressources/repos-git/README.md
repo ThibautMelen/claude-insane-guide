@@ -129,3 +129,10 @@ Les repositories avec le plus de stars :
 - Stars cumulées : 130,000+
 
 **📅 Dernière mise à jour** : 2025-11-17
+
+### Gateways LLM & Économie de Tokens
+
+Passerelles auto-hébergées pour router et optimiser l'utilisation de Claude Code.
+
+- [yanstd888/9routerx](https://github.com/yanstd888/9routerx) ⭐ 419+
+  - Passerelle LLM auto-hébergée en un seul binaire Go (MIT) avec tableau de bord local (`127.0.0.1:20128`), traduction OpenAI/Anthropic/Gemini, 248 modèles gratuits sur 37 fournisseurs, basculement automatique (failover), compression réversible du contexte et budgets par clé API pour Claude Code, Cursor, Cline et Codex ([site officiel](https://9routerx.yanstd.dev))
